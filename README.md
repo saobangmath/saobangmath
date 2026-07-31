@@ -14,5 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 --> 
-[![saobangmath's GitHub stats](https://github-readme-stats.vercel.app/api?username=saobangmath)](https://github.com/anuraghazra/github-readme-stats)
-
+[![GitHub Streak](https://streak-stats.demolab.com/?user=saobangmath)](https://git.io/streak-stats)
