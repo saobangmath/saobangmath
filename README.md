@@ -36,7 +36,7 @@
 ### 🛠️ Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,java,git,rust,linux,docker,jax,pytorch" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,git,rust,linux,docker,pytorch" />
 </p>
 
 ---
