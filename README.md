@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Tai Tran</h1>
+<h1 align="center">Hi 👋, I'm Andy Tran</h1>
 
 <h3 align="center">
   Software Engineer | Researcher | Competitive Programmer
@@ -33,25 +33,10 @@
 
 ---
 
-### 🏆 Competitive Programming
-
-<p align="center">
-  <a href="https://leetcode.com/u/anh_tai/">
-    <img src="https://leetcard.jacoblin.cool/anh_tai?theme=dark&font=Baloo&ext=contest" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/LeetCode-2610%20Max-orange?style=for-the-badge&logo=leetcode" />
-  <img src="https://img.shields.io/badge/Codeforces-1800%2B-blue?style=for-the-badge&logo=codeforces" />
-</p>
-
----
-
 ### 🛠️ Languages and Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,python,rust,java,git,linux,docker,pytorch" />
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,git,rust,linux,docker,jax,pytorch" />
 </p>
 
 ---
