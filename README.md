@@ -16,6 +16,4 @@ Here are some ideas to get you started:
 --> 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=saobangmath)](https://git.io/streak-stats)
 
-![Top Langs](https://vercel.app)
-
-![GitHub Stats](https://vercel.app)
+![saobangmath](https://vercel.app)
