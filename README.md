@@ -1,4 +1,4 @@
-# Hi 👋, I'm [saobangmath]
+# Hi 👋, I'm [Tran Anh Tai]
 
 ### AI Researcher & PhD Student | Generative Models & Sampling
 
