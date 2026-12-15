@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Andy Tran</h1>
 
 <h3 align="center">
-  Software Engineer | Researcher | Competitive Programmer
+  Researcher by day | Competitive Programmer by night
 </h3>
 
 <p align="center">
